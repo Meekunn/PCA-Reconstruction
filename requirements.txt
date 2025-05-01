@@ -1,0 +1,8 @@
+numpy
+scikit-learn
+matplotlib
+scikit-image
+jupyter
+scipy
+plotly
+opencv-python
